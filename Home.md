@@ -4,19 +4,29 @@ A developer-friendly Go package for AI models with multi-provider support.
 
 ## Table of Contents
 
-- [Quick Start](./quick-start.md)
-- [**Multi-Provider Support**](./providers.md) ⚡ NEW
-- [Models](./models.md)
-- [Builder API](./builder.md)
-- [Prompts](./prompts.md)
-- [Streaming](./streaming.md)
-- [Conversations](./conversations.md)
-- [Comparing Models](./comparing.md)
-- [Tool Calling](./tools.md)
-- [Vision/Images](./vision.md)
-- [Structured Output](./schema.md)
-- [Advanced Features](./advanced.md)
-- [Configuration](./configuration.md)
+- [Quick Start](./Quick-Start.md)
+- [Configuration](./Configuration.md)
+- [Models Reference](./Models-Reference.md)
+- [Multi-Provider Support](./Multi‐Provider-Support.md)
+- [Builder API](./Builder.md)
+- [Prompts](./Prompts.md)
+- [Conversations](./Conversations.md)
+- [Streaming](./Streaming.md)
+- [Comparing Models](./Comparing-Models.md)
+- [Tool/Function Calling](./Tool-Function-Calling.md)
+- [Builtin Tools](./Builtin-Tools.md)
+- [Structured Output](./Structured-Output.md)
+- [Structured Output (Parse Retries)](./Structured-Output-with-Parse-Retries.md)
+- [Response Validation & Guardrails](./Response-Validation-&-Guardrails.md)
+- [Smart Retry (Exponential Backoff)](./Smart-Retry-with-Exponential-Backoff.md)
+- [Agents](./Agents.md)
+- [Embeddings](./Embeddings.md)
+- [Audio](./Audio.md)
+- [Vision / Image Input](./Vision---Image-Input.md)
+- [Batch](./Batch.md)
+- [Cost Tracking](./Cost-Tracking.md)
+- [Hooks & Observability](./Hooks-and-Observability.md)
+- [Advanced Features](./Advanced.md)
 
 ## Overview
 

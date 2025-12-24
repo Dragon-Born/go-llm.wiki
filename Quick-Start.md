@@ -125,11 +125,11 @@ ai.Prompt("analyst").
 
 ## Next Steps
 
-- [Multi-Provider Support](./providers.md) - OpenAI, Anthropic, Ollama, Azure
-- [Models Reference](./models.md)
-- [Builder API](./builder.md)
-- [Streaming](./streaming.md)
-- [Advanced Features](./advanced.md)
+- [Multi-Provider Support](./Multi‐Provider-Support.md) - OpenAI, Anthropic, Google, Ollama, Azure
+- [Models Reference](./Models-Reference.md)
+- [Builder API](./Builder.md)
+- [Streaming](./Streaming.md)
+- [Advanced Features](./Advanced.md)
 
 
 
